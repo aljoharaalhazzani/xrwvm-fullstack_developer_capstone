@@ -1,68 +1,73 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <!-- Link the style sheet here -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About Us | Best Cars</title>
+  <link rel="stylesheet" href="/static/bootstrap.min.css">
+  <style>
+    .dealership-nav { background-color: darkturquoise; }
+    .team-photo { width: 120px; height: 120px; object-fit: cover; }
+  </style>
 </head>
-<div>
-  <nav class="navbar navbar-expand-lg navbar-light" style="background-color:darkturquoise; height: 1in;">
-    <div class="container-fluid">
-      <h2 style="padding-right: 5%;">Dealerships</h2>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText" aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="navbarText">
-        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-          <li class="nav-item">
-            <a class="nav-link" style="font-size: larger;" aria-current="page" href="/">Home</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link active" style="font-size: larger;" href="/about">About Us</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" style="font-size: larger;" href="/contact">Contact Us</a>
-          </li>
-        </ul>
-      </div>
-    </div>
-  </nav>
-  
-    <div class="card" style="width: 80%;margin: auto; margin-top:5%;">
-      <div class="banner" name="about-header">
-      <!-- Insert header information here -->
-      </div>
-      <div style="display: flex;flex-direction: row; margin:auto">
-      <div class="card" style="width: 30%;">
-        <img class="card-img-top" src="/static/person.png" alt="Card image">
-        <div class="card-body">
-          <p class="title">Person1</p>
-          <p>Person1 Title</p>
-          <p class="card-text">Some text that explains the person1 in about 2 short sentences</p>
-          <p>person1@example.com</p>
-        </div>
-      </div>
+<body>
+  <header class="dealership-nav">
+    <nav class="navbar container d-flex flex-wrap gap-3 py-3"
+         aria-label="Main navigation">
+      <a class="navbar-brand text-dark" href="/">Dealerships</a>
+      <a class="nav-link text-dark" href="/">Home</a>
+      <a class="nav-link active text-dark fw-bold" href="/about/"
+         aria-current="page">About Us</a>
+      <a class="nav-link text-dark" href="/contact/">Contact Us</a>
+    </nav>
+  </header>
 
-      <div class="card" style="width: 30%;">
-        <img class="card-img-top" src="/static/person.png" alt="Card image">
-        <div class="card-body">
-          <p class="title">Person2</p>
-          <p>Person2 Title</p>
-          <p class="card-text">Some text that explains the person2 in about 2 short sentences</p>
-          <p>person2@example.com</p>
-        </div>
-      </div>
+  <main class="container py-5">
+    <h1>About Us</h1>
+    <p>Best Cars helps shoppers compare dealerships, explore domestic and
+      imported vehicles, and read customer reviews before planning a visit.</p>
 
-      <div class="card" style="width: 30%;">
-        <img class="card-img-top" src="/static/person.png" alt="Card image">
-        <div class="card-body">
-          <p class="title">Person3</p>
-          <p>Person3 Title</p>
-          <p class="card-text">Some text that explains the person3 in about 2 short sentences</p>
-          <p>person3@example.com</p>
+    <h2 class="mt-4">Meet Our Team</h2>
+    <div class="row g-3">
+      <article class="col-md-4">
+        <div class="card h-100 p-3">
+          <img class="team-photo rounded-circle"
+               src="https://randomuser.me/api/portraits/women/44.jpg"
+               alt="Illustrative portrait for Maya Bennett">
+          <h3 class="h5 mt-3">Maya Bennett</h3>
+          <p><strong>Customer Experience Lead</strong></p>
+          <p>Maya answers shoppers’ questions and helps them plan their
+            dealership visits.</p>
+          <a href="mailto:maya.bennett@example.com">maya.bennett@example.com</a>
         </div>
-      </div>
-    </div>
-    </div>
-    </div>
-    
-</div>
+      </article>
 
+      <article class="col-md-4">
+        <div class="card h-100 p-3">
+          <img class="team-photo rounded-circle"
+               src="https://randomuser.me/api/portraits/men/32.jpg"
+               alt="Illustrative portrait for Daniel Rivera">
+          <h3 class="h5 mt-3">Daniel Rivera</h3>
+          <p><strong>Dealer Relations Manager</strong></p>
+          <p>Daniel works with dealerships to keep vehicle listings and
+            contact information current.</p>
+          <a href="mailto:daniel.rivera@example.com">daniel.rivera@example.com</a>
+        </div>
+      </article>
+
+      <article class="col-md-4">
+        <div class="card h-100 p-3">
+          <img class="team-photo rounded-circle"
+               src="https://randomuser.me/api/portraits/women/68.jpg"
+               alt="Illustrative portrait for Sophie Chen">
+          <h3 class="h5 mt-3">Sophie Chen</h3>
+          <p><strong>Vehicle Research Specialist</strong></p>
+          <p>Sophie prepares guides that compare vehicle features and
+            ownership costs.</p>
+          <a href="mailto:sophie.chen@example.com">sophie.chen@example.com</a>
+        </div>
+      </article>
+    </div>
+  </main>
+</body>
 </html>
