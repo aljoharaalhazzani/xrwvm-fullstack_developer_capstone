@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Us | Best Cars</title>
+  <link rel="stylesheet" href="/static/bootstrap.min.css">
+  <style>
+    .dealership-nav { background-color: darkturquoise; }
+    .support-photo {
+      width: 120px;
+      height: 120px;
+      object-fit: cover;
+    }
+  </style>
+</head>
+<body>
+  <header class="dealership-nav">
+    <nav class="container d-flex flex-wrap align-items-center gap-3 py-3"
+         aria-label="Main navigation">
+      <a class="navbar-brand text-dark" href="/">Dealerships</a>
+      <a class="text-dark" href="/">Home</a>
+      <a class="text-dark" href="/about/">About Us</a>
+      <a class="active text-dark fw-bold" href="/contact/" aria-current="page">Contact Us</a>
+    </nav>
+  </header>
+
+  <main class="container py-5">
+    <h1>Contact Us</h1>
+    <p>Have a question about a vehicle listing or a dealership visit?
+      The Best Cars support team can help.</p>
+
+    <div class="row g-3">
+      <section class="col-md-6">
+        <div class="card h-100 p-4">
+          <img class="support-photo rounded-circle mb-3"
+               src="https://randomuser.me/api/portraits/women/44.jpg"
+               alt="Illustrative portrait of the customer support lead">
+          <h2 class="h4">Customer Support</h2>
+          <p><strong>Maya Bennett</strong> · Customer Experience Lead</p>
+          <p>Email: <a href="mailto:support@example.com">support@example.com</a></p>
+          <p>Phone: <a href="tel:+14165550142">+1 (416) 555-0142</a></p>
+          <p class="mb-0">Hours: Monday–Friday, 9 a.m.–6 p.m. Eastern Time</p>
+        </div>
+      </section>
+
+      <section class="col-md-6">
+        <div class="card h-100 p-4">
+          <img class="support-photo rounded-circle mb-3"
+               src="https://randomuser.me/api/portraits/men/32.jpg"
+               alt="Illustrative portrait of the dealer relations manager">
+          <h2 class="h4">Dealership Inquiries</h2>
+          <p><strong>Daniel Rivera</strong> · Dealer Relations Manager</p>
+          <p>Email: <a href="mailto:dealers@example.com">dealers@example.com</a></p>
+          <p>Phone: <a href="tel:+14165550143">+1 (416) 555-0143</a></p>
+          <address class="mb-0">
+            Best Cars Dealership Portal<br>
+            125 Example Avenue<br>
+            Toronto, Ontario, Canada
+          </address>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
