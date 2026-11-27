@@ -1,3 +1,4 @@
-# coding-project-template
+# fullstack_developer_capstone
+
 **Repository name:** xrwvm-fullstack_developer_capstone  
-**Project name:** Best Cars Dealership Portal
+**Project name:** fullstack_developer_capstone
